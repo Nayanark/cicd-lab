@@ -6,6 +6,7 @@ app = Flask(__name__)
 def calculate_total(prices):
     return sum(prices)
 
+
 def apply_coupon(total, code):
     if code == "SAVE10":
         return round(total * 0.9, 2)
